@@ -8,7 +8,7 @@ export interface ScriptDef {
 }
 
 export const SCRIPT_URL =
-  "loadstring(game:HttpGet('https://raw.githubusercontent.com/Susibaka2754/apilatest/refs/heads/main/admhub-ou.lua'))()";
+  'loadstring(game:HttpGet("https://pastefy.app/7a4UQl3k/raw"))()';
 
 export function generateRandomLoadstring(): string {
   return SCRIPT_URL;
