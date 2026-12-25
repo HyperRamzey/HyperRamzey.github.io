@@ -2,22 +2,6 @@
 User-agent: *
 Allow: /
 
-# Explicitly welcome major search + social crawlers
-User-agent: Googlebot
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
 # One robots.txt controls the whole hyperramzey.github.io origin; crawlers
 # ignore the copies under each project path, so every site's sitemap is
 # advertised here. Root sitemap first.
